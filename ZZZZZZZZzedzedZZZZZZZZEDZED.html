@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <p>Javascript classes.</p>
+        <p id="wow1"></p>
+        <p id="wow2"></p>
+        <script>
+            class Wow {
+                constructor(String, Number) {
+                    this.String = String;
+                    this.Number = Number;
+                }
+
+                Something() {
+                    let howmuchwow = new Date;
+                    return howmuchwow.getFullYear() - this.Number;
+                }
+            }
+
+            const wow1 = new Wow("Something", 90);
+            document.getElementById("wow1").innerHTML = "String : " + wow1.String + ". Number " + wow1.Something();
+            const wow2 = new Wow("Something two times, Something", 11);
+            document.getElementById("wow2").innerHTML = "String : " + wow2.String + ". Number " + wow2.Something();
+        </script>
+    </body>
+</html>
